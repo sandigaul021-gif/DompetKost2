@@ -1,0 +1,53 @@
+DOMPETKOST
+==========
+
+Untuk pemasangan Android, baca Panduan-Android.txt. Aplikasi PWA memerlukan
+alamat HTTPS agar dapat dipasang dan digunakan offline.
+
+MULAI CEPAT
+1. Buka index.html di browser untuk memakai aplikasi tanpa internet.
+2. Pilih "Mulai pakai" pada banner data contoh.
+3. Isi nama, uang awal bulan, dan target tabungan.
+4. Gunakan "Catat transaksi" setiap kali uang masuk atau keluar.
+5. Buka Anggaran untuk mengatur batas kategori dan batas harian.
+
+FITUR
+- Dashboard menampilkan saldo, batas harian, tren harian/mingguan, dan kategori.
+- Transaksi dapat dicari, difilter, diedit, dan dihapus.
+- Anggaran tersimpan per bulan. Uang awal bulan perlu diisi untuk setiap bulan.
+- Tambahkan tagihan kos, listrik, dan tagihan lain di Anggaran. Gunakan Catat
+  bayar untuk mencatat pembayaran. Tagihan bisa disalin dari bulan sebelumnya.
+- Tabungan mendukung tujuan, setoran, penarikan, serta target mingguan/bulanan.
+- Asisten lokal membantu membaca angka dan menyiapkan transaksi dari kalimat
+  seperti "catat makan 25 ribu". Periksa formulir sebelum menyimpan.
+- Pengaturan menyediakan cadangan JSON, impor, dan ekspor transaksi CSV.
+
+BATAS HARIAN
+Batas otomatis membagi uang yang tersedia setelah pengeluaran dan sisa target
+tabungan dengan jumlah hari tersisa. Pengeluaran pada tanggal acuan ditambahkan
+kembali saat menghitung batas awal hari. Tagihan yang direncanakan dan belum
+dibayar disisihkan dari batas otomatis. Pembayaran melalui Catat bayar
+dikecualikan dari pemakaian batas harian. Anda dapat mengatur batas tetap
+di Anggaran.
+Target mingguan dikonversi menjadi target bulanan dengan jumlah hari / 7.
+Saldo tabungan tujuan mencakup semua bulan.
+
+AI ONLINE (OPSIONAL)
+1. Pasang Python 3 jika belum tersedia.
+2. Jalankan Mulai-DompetKost.bat.
+3. Masukkan API key OpenAI saat diminta, atau tekan Enter untuk mode lokal.
+4. Di halaman Asisten AI, aktifkan AI online dan setujui pengiriman ringkasan.
+5. Pertanyaan dan ringkasan angka dikirim saat pesan dikirim. Biaya API dapat
+   berlaku. API key hanya disimpan di memori selama peluncur berjalan.
+6. Biarkan jendela peluncur terbuka. Tutup setelah selesai.
+
+Model bawaan adalah gpt-6.3-astra. Jika model tidak tersedia pada akun Anda,
+jalankan peluncur dengan variabel lingkungan OPENAI_MODEL berisi nama model
+yang dapat diakses akun Anda.
+
+DATA
+Data tersimpan di browser dan alamat aplikasi yang digunakan. File index.html
+dan alamat http://127.0.0.1:8765 dapat memiliki penyimpanan terpisah. Jika
+berpindah cara membuka aplikasi, ekspor cadangan JSON lalu impor di alamat baru.
+Gunakan browser dan alamat yang sama untuk melanjutkan data. Menghapus data
+browser dapat menghapus catatan. Simpan cadangan secara berkala.

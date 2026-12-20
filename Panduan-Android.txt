@@ -1,0 +1,52 @@
+DOMPETKOST UNTUK ANDROID
+=======================
+
+FITUR
+- Tampilan HP dengan navigasi bawah dan tombol catat cepat.
+- Ikon aplikasi, pemasangan dari Chrome, dan penggunaan offline.
+- Dashboard, anggaran, tagihan, tabungan, serta asisten lokal.
+- Pengingat dalam aplikasi dan file pengingat kalender harian.
+- Cadangan JSON untuk memindahkan data antarperangkat.
+
+CARA MEMASANG
+1. Ekstrak DompetKost-Website.zip di laptop.
+2. Terbitkan isi folder tersebut di layanan hosting situs HTTPS.
+   Contoh gratis adalah GitHub Pages.
+3. Untuk GitHub Pages, buat repository, unggah seluruh isi paket website
+   termasuk folder icons, lalu simpan perubahan. Pastikan index.html berada
+   di root repository.
+4. Buka Settings > Pages. Pada Build and deployment pilih Deploy from a branch,
+   pilih main dan / (root), lalu Save. Tunggu hingga alamat HTTPS tersedia.
+5. Buka alamat tersebut di Chrome Android. Tekan Pasang jika muncul, atau
+   menu tiga titik > Instal aplikasi / Tambahkan ke layar utama.
+6. Tunggu halaman selesai dimuat saat online sebelum mencoba mode offline.
+
+Panduan GitHub Pages
+https://docs.github.com/en/pages/quickstart
+
+Paket website berisi berkas aplikasi dan data contoh bawaan. Data pribadi
+disimpan di browser perangkat. Repository publik membuat berkas aplikasi
+terlihat publik. Jangan unggah file cadangan ke repository.
+
+DATA DARI LAPTOP
+1. Di DompetKost laptop buka Pengaturan > Ekspor cadangan.
+2. Pindahkan file JSON ke HP.
+3. Di DompetKost HP buka Pengaturan > Impor cadangan.
+Data laptop dan HP tidak tersinkron otomatis. Ekspor dan impor mengganti
+data tujuan setelah konfirmasi.
+
+PENGINGAT
+Buka Pengaturan > Atur pengingat. Pengingat dalam aplikasi berjalan saat
+aplikasi terbuka. Untuk pengingat saat aplikasi ditutup, pilih Ke kalender
+dan buka file .ics dengan aplikasi kalender yang mendukung impor acara.
+Pastikan pengingat acara di kalender aktif. Izin notifikasi browser bersifat
+opsional dan bergantung pada dukungan perangkat.
+
+ASISTEN
+Asisten lokal dapat digunakan langsung di HP. AI generatif online memerlukan
+layanan penghubung tersendiri. Peluncur Python dalam paket lengkap menyediakan
+AI online untuk penggunaan di laptop. API key dan biaya layanan berlaku jika
+fitur online digunakan.
+
+Jika data browser dihapus, catatan lokal dapat ikut terhapus. Simpan cadangan
+JSON secara berkala melalui Pengaturan.

@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "DompetKost — Keuangan Anak Kos",
+  "short_name": "DompetKost",
+  "description": "Catat pengeluaran, atur anggaran, dan pantau tabungan.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f1",
+  "theme_color": "#163c32",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Catat transaksi", "url": "./?shortcut=transaksi", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "Tabungan", "url": "./?shortcut=tabungan", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}
+  ]
+}
